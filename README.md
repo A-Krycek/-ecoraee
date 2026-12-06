@@ -1,0 +1,5 @@
+# EcoRAEE Academy
+
+Sitio estático para estudiar EcoRAEE Cloud. Abre `index.html` en un navegador o sube los tres archivos del sitio a la raíz de un repositorio GitHub. En Settings > Pages selecciona Deploy from a branch, main y / (root). La URL será https://TU-USUARIO.github.io/ecoraee-academy/ si ese es el nombre del repositorio.
+
+Incluye 39 preguntas de selección múltiple y 116 tarjetas/preguntas de defensa (algunas preguntas aparecen en ambos modos), seis módulos, simulacro aleatorio, repaso de errores, estadísticas locales y dos calculadoras. Las respuestas abiertas se autoevalúan; no hay evaluación semántica automática. El flujo es un modelo simplificado de corte fijo. Las respuestas derivan de las guías Markdown y el compendio, no de una verificación independiente del proyecto o de AWS. Se incorporaron respuestas de las guías y del banco de Arquitectura Empresarial. Antes de publicar, revisa los datos de estudio por si contienen información interna del proyecto. El progreso se guarda en localStorage cuando el navegador lo permite.
